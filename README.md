@@ -87,4 +87,4 @@ Examines the distribution and patterns of data across age groups.
 
 ## Author
 
-Chennupati Jyothi
+Jyothi Chennupati
