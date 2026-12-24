@@ -6,6 +6,8 @@ An interactive data analysis project developed using Microsoft Power BI and Snow
 
 The project demonstrates data loading, SQL-based exploration, data transformation, and interactive dashboard development.
 
+This project is intended for data analytics and visualization practice and does not provide medical or clinical conclusions.
+
 ## Objectives
 
 - Explore panic attack-related data.
